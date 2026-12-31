@@ -1,4 +1,4 @@
 # forge-offsite
-Backup tool test
+Personal backup tool used only by the owner.
 
 [Privacy policy](privacy.html)
